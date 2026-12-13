@@ -6,7 +6,7 @@ Computer Science undergraduate focused on backend engineering, distributed syste
 
 Experienced in developing backend applications using **Java, Spring Boot, PostgreSQL, Microservices, Apache Kafka, and Redis**. Interested in system design, scalable architectures, and solving engineering problems through clean, maintainable code.
 
-[LinkedIn](https://www.linkedin.com/in/faizanakhtar123/) · [Email](mailto:faizanakhtar9024@gmail.com) · [GitHub](https://github.com/faizanakhtar123)
+[LinkedIn](https://www.linkedin.com/in/faizan-akhtar-java/) · [Email](mailto:faizanakhtar9024@gmail.com) · [GitHub](https://github.com/faizan-java)
 
 ---
 
