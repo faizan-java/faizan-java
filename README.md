@@ -8,7 +8,7 @@ Working with **Java, Spring Boot, PostgreSQL, Microservices, Apache Kafka, and R
 
 Interested in backend architecture, system design, database optimization, and building software that solves real-world problems.
 
-[LinkedIn](https://www.linkedin.com/in/faizan-akhtar-java/) · [Email](mailto\:faizanakhtar9024@gmail.com) · [GitHub](https://github.com/faizan-java)
+[LinkedIn](https://www.linkedin.com/in/faizan-akhtar-java/) · [Email](mailto:faizanakhtar9024@gmail.com) · [GitHub](https://github.com/faizan-java) · [LeetCode](https://leetcode.com/u/faizan-java/)
 
 ---
 
@@ -19,7 +19,7 @@ Interested in backend architecture, system design, database optimization, and bu
 - **Distributed Systems:** Microservices, Apache Kafka, Redis
 - **Databases:** PostgreSQL, MySQL
 - **Frontend:** React.js, HTML5, CSS3, Tailwind CSS
-- **Developer Tools:** Git, GitHub, Maven, Docker, Postman,
+- **Developer Tools:** Git, GitHub, Maven, Docker, Postman, IntelliJ IDEA
 
 ### Currently Exploring
 
