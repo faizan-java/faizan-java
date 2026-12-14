@@ -1,37 +1,46 @@
 # Faizan Akhtar
 
-**Java Backend Developer | CSE (AIML) | Open Source Contributor**
+**Java Backend Developer | Third-Year B.Tech CSE (AIML) | Open Source Contributor**
 
-Computer Science undergraduate focused on backend engineering, distributed systems, and building reliable software.
+Third-year Computer Science undergraduate passionate about building scalable backend applications, distributed systems, and reliable software.
 
-Experienced in developing backend applications using **Java, Spring Boot, PostgreSQL, Microservices, Apache Kafka, and Redis**. Interested in system design, scalable architectures, and solving engineering problems through clean, maintainable code.
+Working with **Java, Spring Boot, PostgreSQL, Microservices, Apache Kafka, and Redis**. Currently exploring **Artificial Intelligence**, strengthening problem-solving skills through **Data Structures & Algorithms**, and contributing to open-source projects.
 
-[LinkedIn](https://www.linkedin.com/in/faizan-akhtar-java/) · [Email](mailto:faizanakhtar9024@gmail.com) · [GitHub](https://github.com/faizan-java)
+Interested in backend architecture, system design, database optimization, and building software that solves real-world problems.
+
+[LinkedIn](https://www.linkedin.com/in/faizan-akhtar-java/) · [Email](mailto\:faizanakhtar9024@gmail.com) · [GitHub](https://github.com/faizan-java)
 
 ---
 
 ### Technical Skills
 
-**Languages:** Java, Python, JavaScript, TypeScript
+- **Languages:** Java, Python, JavaScript, TypeScript
+- **Backend Development:** Spring Boot, Spring Security, Hibernate, JPA, REST APIs
+- **Distributed Systems:** Microservices, Apache Kafka, Redis
+- **Databases:** PostgreSQL, MySQL
+- **Frontend:** React.js, HTML5, CSS3, Tailwind CSS
+- **Developer Tools:** Git, GitHub, Maven, Docker, Postman,
 
-**Backend:** Spring Boot, Spring Security, Hibernate, JPA, REST APIs, Microservices
+### Currently Exploring
 
-**Distributed Systems:** Apache Kafka, Redis
+- Artificial Intelligence and AI-powered applications
+- Data Structures & Algorithms
+- System Design and Scalable Architecture
+- Advanced Backend Engineering
 
-**Frontend:** React, HTML5, CSS3, Tailwind CSS
+### Open Source Contributions
 
-**Databases:** PostgreSQL, MySQL
-
-**Tools:** Git, GitHub, Maven, Postman, IntelliJ IDEA, Docker
+Actively contributing to open-source projects and collaborating with developer communities to improve real-world software.
 
 ### Areas of Interest
 
-- Backend Architecture & Distributed Systems
-- Data Structures & Algorithms
+- Backend Engineering
+- Artificial Intelligence
+- Distributed Systems
 - System Design
 - Database Design & Optimization
 - Open Source Software
 
-### Connect
+### Let's Connect
 
-Open to collaborating on backend engineering, distributed systems, and open-source projects.
+Always open to collaborating on meaningful software projects, contributing to open source, and connecting with fellow developers.
