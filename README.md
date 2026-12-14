@@ -4,7 +4,7 @@
 
 Third-year Computer Science undergraduate passionate about building scalable backend applications, distributed systems, and reliable software.
 
-Working with **Java, Spring Boot, PostgreSQL, Microservices, Apache Kafka, and Redis**. Currently exploring **Artificial Intelligence**, strengthening problem-solving skills through **Data Structures & Algorithms**, and contributing to open-source projects.
+Working with **Java, Spring Boot, PostgreSQL, Microservices, Apache Kafka, and Redis**. Currently learning **Artificial Intelligence**, strengthening problem-solving skills through **Data Structures & Algorithms**, and contributing to open-source projects.
 
 Interested in backend architecture, system design, database optimization, and building software that solves real-world problems.
 
